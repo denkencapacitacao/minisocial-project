@@ -16,7 +16,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="Repositories\" />
+      <ProjectReference Include="..\MiniSocial.Domain\MiniSocial.Domain.csproj" />
     </ItemGroup>
 
 </Project>

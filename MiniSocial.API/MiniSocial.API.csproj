@@ -16,4 +16,9 @@
       <Folder Include="Controllers\" />
     </ItemGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\MiniSocial.Application\MiniSocial.Application.csproj" />
+      <ProjectReference Include="..\MiniSocial.Infrastructure\MiniSocial.Infrastructure.csproj" />
+    </ItemGroup>
+
 </Project>

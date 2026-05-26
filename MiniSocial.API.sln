@@ -6,6 +6,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniSocial.Infrastructure",
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniSocial.Application", "MiniSocial.Application\MiniSocial.Application.csproj", "{94394154-9226-494B-9C38-2AD39E167729}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniSocial.Domain", "MiniSocial.Domain\MiniSocial.Domain.csproj", "{43D9E8CB-75BB-4F9A-92F0-188E47D804ED}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +26,9 @@ Global
 		{94394154-9226-494B-9C38-2AD39E167729}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{94394154-9226-494B-9C38-2AD39E167729}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{94394154-9226-494B-9C38-2AD39E167729}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43D9E8CB-75BB-4F9A-92F0-188E47D804ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43D9E8CB-75BB-4F9A-92F0-188E47D804ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43D9E8CB-75BB-4F9A-92F0-188E47D804ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43D9E8CB-75BB-4F9A-92F0-188E47D804ED}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
