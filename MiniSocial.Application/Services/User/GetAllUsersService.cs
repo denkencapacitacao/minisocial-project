@@ -15,16 +15,6 @@ public class GetAllUsersService : IGetAllUsers
 
     public List<UserResponse> Execute()
     {
-        List<Domain.Entities.User> users = _userRepository.GetAll();
-
-        return users.Select(user => new UserResponse()
-        {
-            Id = user.Id,
-            Name = user.Name,
-            Email = user.Email,
-            Username = user.Username,
-            CreatedAt = user.CreatedAt
-        }).ToList();
     }
 }
 

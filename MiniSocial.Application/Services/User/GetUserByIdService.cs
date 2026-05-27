@@ -15,18 +15,5 @@ public class GetUserByIdService : IGetUserById
 
     public GetUserByIdResponse Execute(int id)
     {
-        Domain.Entities.User? user = _userRepository.GetById(id);
-
-        if (user == null)
-            throw new Exception("User not found");
-
-        return new GetUserByIdResponse()
-        {
-            Id = user.Id,
-            Name = user.Name,
-            Username = user.Username,
-            Email = user.Email,
-            CreatedAt = user.CreatedAt
-        };
     }
 }
